@@ -14,25 +14,12 @@
 * enter name, code python 3.7
 * Change default execution role
 * Use an existing role, choose role you created 
-* paste code for stopping:
-
-import boto3\
-region = 'eu-central-1'                                           # choose your region\
-instances = ['i-12345cb6de4f78g9h', 'i-08ce9b2d7eccf6d26']        # copy instance ID (only i-numbers, not the name in brackets)\
-ec2 = boto3.client('ec2', region_name=region)
-
-def lambda_handler(event, context):\
-    ec2.stop_instances(InstanceIds=instances)\
-    print('stopped your instances: ' + str(instances))
-	
 --------------------------------------------------------------------
-* paste code for starting: (another Lambda function)
 
-import boto3\
-region = 'eu-central-1'                                           # choose your region\
-instances = ['i-12345cb6de4f78g9h', 'i-08ce9b2d7eccf6d26']        # copy instance ID (only i-numbers, not the name in brackets)\
-ec2 = boto3.client('ec2', region_name=region)
+* code for stopping:
 
-def lambda_handler(event, context):\
-    ec2.start_instances(InstanceIds=instances)\
-    print('started your instances: ' + str(instances))
+[lambda - stopping instance.txt](https://github.com/sofijaz/aws-jenkins/files/9896430/lambda.-.stopping.instance.txt)
+	
+* code for starting: (another Lambda function)
+
+[lambda - starting insance.txt](https://github.com/sofijaz/aws-jenkins/files/9896432/lambda.-.starting.insance.txt)
