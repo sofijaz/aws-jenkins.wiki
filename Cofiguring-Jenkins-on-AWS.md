@@ -45,6 +45,6 @@
 
 ### **Configuring Jenkins:**
 * connect to http://<your_server_public_DNS>:8080 from your browser (instance - public IP address)
-* unlock Jenkins with pass that you coppied when installing Jenkins
+* unlock Jenkins with pass that you copied when installing Jenkins
 * under Manage Plugins, install Amazon EC2 plugin
 * under Manage Nodes and Clouds, Configure Clouds and choose Amazon EC2 instance
